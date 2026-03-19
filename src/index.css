@@ -1,0 +1,47 @@
+@import url('https://fonts.googleapis.com/css2?family=Suranna&family=Inter:wght@300;400;500;600&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --color-oxford-navy: #0d1b2a;
+  --color-burnt-copper: #b87333;
+  --color-platinum-grey: #dbe0e3;
+  --color-dark-navy: #08121c;
+
+  --font-display: "Suranna", serif;
+  --font-sans: "Inter", sans-serif;
+}
+
+@layer base {
+  body {
+    @apply bg-oxford-navy text-platinum-grey font-sans antialiased;
+  }
+
+  h1, h2, h3, h4, h5, h6 {
+    @apply font-display;
+  }
+}
+
+.text-outline {
+  -webkit-text-stroke: 1px #dbe0e3;
+  color: transparent;
+}
+
+.asymmetrical-grid {
+  display: grid;
+  grid-template-columns: repeat(12, 1fr);
+  gap: 2rem;
+}
+
+.service-card {
+  @apply border border-platinum-grey/20 p-8 transition-all duration-500 ease-out cursor-pointer;
+}
+
+.service-card:hover {
+  @apply border-burnt-copper;
+  transform: translateY(-4px);
+}
+
+.section-divider {
+  @apply h-[0.5px] w-full bg-burnt-copper block;
+}
+
